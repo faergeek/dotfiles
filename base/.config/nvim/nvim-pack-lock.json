@@ -156,6 +156,10 @@
     "vim-rhubarb": {
       "rev": "5496d7c94581c4c9ad7430357449bb57fc59f501",
       "src": "https://github.com/tpope/vim-rhubarb"
+    },
+    "yaml-companion.nvim": {
+      "rev": "fc8dc139ab8f410ae830d5cf48f9558f47c701f8",
+      "src": "https://github.com/mosheavni/yaml-companion.nvim"
     }
   }
 }

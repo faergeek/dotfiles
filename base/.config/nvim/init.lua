@@ -197,6 +197,7 @@ vim.pack.add {
   gh 'j-hui/fidget.nvim',
   gh 'mason-org/mason.nvim',
   gh 'b0o/schemastore.nvim',
+  gh 'mosheavni/yaml-companion.nvim',
   gh 'folke/lazydev.nvim',
   gh 'neovim/nvim-lspconfig',
   gh 'mason-org/mason-lspconfig.nvim',
