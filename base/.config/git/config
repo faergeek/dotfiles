@@ -2,7 +2,6 @@
 	gpgSign = true
 [core]
 	pager = delta
-	quotepath = false
 [delta]
 	hyperlinks = true
 	blame-palette = "brightwhite white"
