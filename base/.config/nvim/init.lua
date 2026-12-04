@@ -14,6 +14,7 @@ vim.opt.fixeol = false
 vim.opt.foldcolumn = 'auto:9'
 vim.opt.foldlevelstart = 99
 vim.opt.foldtext = ''
+vim.opt.formatoptions:append 'ro'
 vim.opt.guicursor =
   'n-v-sm:block,i-c-ci-ve:ver25,r-cr-o:hor20,a:blinkwait300-blinkon200-blinkoff150'
 vim.opt.guifont = 'FantasqueSansM Nerd Font'
