@@ -268,6 +268,12 @@ require('persistence').setup {}
 
 require('gitsigns').setup {
   attach_to_untracked = true,
+  diff_opts = {
+    algorithm = 'patience',
+    internal = true,
+    indent_heuristic = true,
+    linematch = 0,
+  },
   numhl = true,
 }
 
