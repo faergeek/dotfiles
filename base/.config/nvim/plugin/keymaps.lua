@@ -165,13 +165,13 @@ vim.keymap.set(
   { silent = true }
 )
 
-vim.keymap.set('n', '<leader>gfl', '<Cmd>Git log %<CR>')
-vim.keymap.set('n', '<leader>gl', '<Cmd>Git log<CR>')
+vim.keymap.set('n', '<leader>gfl', '<Cmd>Git! log %<CR>')
+vim.keymap.set('n', '<leader>gl', '<Cmd>Git! log<CR>')
 
 vim.keymap.set(
   'x',
   '<leader>gl',
-  '":Git log -L" . line("v") . "," . line(".") . ":" . "%<CR>"',
+  '":Git! log -L" . line("v") . "," . line(".") . ":" . "%<CR>"',
   { expr = true, silent = true }
 )
 
