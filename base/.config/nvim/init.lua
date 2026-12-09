@@ -86,6 +86,8 @@ vim.lsp.enable {
   'tilt_ls',
 }
 
+vim.hl.priorities.semantic_tokens = 90
+
 vim.filetype.add {
   extension = {
     mli = 'ocamlinterface',
