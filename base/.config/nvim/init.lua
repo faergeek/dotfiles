@@ -354,6 +354,6 @@ vim.api.nvim_create_autocmd('QuickFixCmdPost', {
 })
 
 vim.api.nvim_create_autocmd(
-  'TextYankPost',
+  { 'TextYankPost', 'TextPutPost' },
   { callback = function() vim.hl.hl_op() end }
 )
