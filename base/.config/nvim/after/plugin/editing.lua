@@ -19,6 +19,11 @@ require('oil').setup {
   },
 }
 
+vim.api.nvim_create_autocmd('FileType', {
+  pattern = 'oil',
+  callback = function() vim.cmd.bcd(require('oil').get_current_dir()) end,
+})
+
 require('buffer_manager').setup {
   line_keys = '',
   show_indicators = 'after',
