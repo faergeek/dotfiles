@@ -282,6 +282,11 @@ vim.api.nvim_create_autocmd('BufReadPost', {
   end,
 })
 
+vim.api.nvim_create_autocmd('FileType', {
+  pattern = { 'checkhealth', 'man' },
+  callback = function() vim.opt_local.bufhidden = 'delete' end,
+})
+
 vim.api.nvim_create_autocmd('OptionSet', {
   pattern = 'termguicolors',
   callback = function()
