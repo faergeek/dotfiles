@@ -1,7 +1,7 @@
 vim.opt.backupcopy = 'yes'
 vim.opt.breakindent = true
 if not vim.env.SSH_TTY then vim.opt.clipboard = 'unnamedplus' end
-vim.opt.diffopt:append { 'algorithm:patience' }
+vim.opt.diffopt:append 'algorithm:patience'
 vim.opt.expandtab = true
 vim.opt.exrc = true
 vim.opt.fillchars = {
@@ -37,17 +37,13 @@ vim.opt.number = true
 vim.opt.relativenumber = true
 vim.opt.ruler = false
 vim.opt.scrolloff = 8
-vim.opt.sessionoptions:remove {
-  'blank',
-  'curdir',
-  'terminal',
-}
+vim.opt.sessionoptions:remove 'blank'
+vim.opt.sessionoptions:remove 'curdir'
+vim.opt.sessionoptions:remove 'terminal'
 vim.opt.shiftround = true
 vim.opt.shiftwidth = 0
-vim.opt.shortmess:append {
-  W = true,
-  c = true,
-}
+vim.opt.shortmess:append 'W'
+vim.opt.shortmess:append 'c'
 vim.opt.showbreak = '↳ '
 vim.opt.sidescrolloff = 8
 vim.opt.signcolumn = 'yes'
