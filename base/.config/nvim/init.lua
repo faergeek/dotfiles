@@ -251,6 +251,7 @@ require('snacks').setup {
     convert = { notify = false },
     doc = { enabled = false },
   },
+  input = {},
   picker = {
     formatters = {
       file = { filename_first = true, truncate = 200 },
