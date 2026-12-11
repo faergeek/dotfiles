@@ -37,9 +37,6 @@ vim.opt.number = true
 vim.opt.relativenumber = true
 vim.opt.ruler = false
 vim.opt.scrolloff = 8
-vim.opt.sessionoptions:remove 'blank'
-vim.opt.sessionoptions:remove 'curdir'
-vim.opt.sessionoptions:remove 'terminal'
 vim.opt.shiftround = true
 vim.opt.shiftwidth = 0
 vim.opt.shortmess:append 'W'
