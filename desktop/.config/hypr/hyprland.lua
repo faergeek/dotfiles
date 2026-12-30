@@ -315,7 +315,7 @@ hl.window_rule {
 
 hl.window_rule {
   match = {
-    class = '^(zen)$',
+    class = '^(firefox|zen)$',
     title = '^(Картинка в картинке)$',
   },
   suppress_event = 'activatefocus maximize',
