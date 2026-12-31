@@ -28,7 +28,7 @@ function fish_prompt
         printf '#'
     else
         set_color magenta
-        printf ''
+        printf '$'
     end
 
     set_color normal
