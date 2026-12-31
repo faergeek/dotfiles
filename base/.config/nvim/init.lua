@@ -231,6 +231,10 @@ vim.pack.add {
 
 require('catppuccin').setup {
   auto_integrations = true,
+  float = {
+    solid = true,
+    transparent = true,
+  },
   lsp_styles = {
     underlines = {
       errors = { 'undercurl' },
@@ -239,6 +243,7 @@ require('catppuccin').setup {
       information = { 'undercurl' },
     },
   },
+  transparent_background = true,
 }
 
 require('mini.icons').setup {}
