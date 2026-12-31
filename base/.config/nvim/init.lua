@@ -9,6 +9,8 @@ vim.opt.fillchars = {
   fold = ' ',
   foldclose = '',
   foldopen = '',
+  stl = '─',
+  stlnc = '─',
 }
 vim.opt.fixeol = false
 vim.opt.foldcolumn = 'auto:9'
@@ -132,7 +134,7 @@ function _G.statusline()
   ---@type string[]
   local parts = {}
 
-  table.insert(parts, ' 󰕰 %{winnr()} %<')
+  table.insert(parts, ' %<')
   table.insert(
     parts,
     table.concat {
@@ -145,11 +147,11 @@ function _G.statusline()
       ': &filetype == "help"          ? "%f"',
       ': &filetype == "oil"           ? \'%{v:lua.oil_buf_name(0)}\'',
       ':                                \'%{expand("%:p:~:.") ?? "[No Name]"}\'',
-      '%}',
+      '%} ',
     }
   )
-  table.insert(parts, '%( %m%)')
-  table.insert(parts, '%( %r%)')
+  table.insert(parts, '%(%m %)')
+  table.insert(parts, '%(%r %)')
   table.insert(parts, '%=')
   table.insert(
     parts,
