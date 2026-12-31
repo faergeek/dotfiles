@@ -3,9 +3,7 @@
 #waybar {
   background: none;
   color: @crust;
-  font:
-    14px FantasqueSansM Nerd Font Propo,
-    Cantarell;
+  font: 14px FantasqueSansM Nerd Font Propo;
   text-shadow: 0 0 4px @mauve;
 }
 
