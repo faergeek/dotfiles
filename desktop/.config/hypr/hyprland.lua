@@ -298,6 +298,7 @@ hl.window_rule { match = { class = '^(hyprland-share-picker)$' }, float = true }
 hl.window_rule { match = { class = '^(mpv)$' }, float = true }
 hl.window_rule { match = { class = '^(org.gnome.Loupe)$' }, float = true }
 hl.window_rule { match = { class = '^(org.gnome.Showtime)$' }, float = true }
+hl.window_rule { match = { class = '^(swappy)$' }, float = true }
 
 hl.window_rule {
   match = { class = '^(org.keepassxc.KeePassXC)$' },
